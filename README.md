@@ -1,7 +1,7 @@
 # Merhaba, Ben Muhammed Kayra Bulut! 👋
 
 ## 🌟 Hakkımda
-Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği mezunu ve aynı üniversitede yüksek lisans öğrencisi Muhammed Kayra Bulut. TÜBİTAK BİLGEM'de tam zamanlı olarak çalışıyorum ve burada C++ ve Python3 kullanarak projeler geliştiriyorum.
+Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği mezunu ve aynı üniversitede yüksek lisans mezunu ve doktora öğrencisi Muhammed Kayra Bulut. TÜBİTAK BİLGEM'de tam zamanlı olarak çalışıyorum ve burada C++ ve Python3 kullanarak projeler geliştiriyorum.
 
 ## 💼 İş Deneyimi
 - **TÜBİTAK BİLGEM:** C++ ve Python3 ile projeler geliştiriyorum.
@@ -9,7 +9,8 @@ Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği m
 - **TCDD:** Python ile projeler geliştirdim.
 
 ## 🎓 Eğitim
-- **Yıldız Teknik Üniversitesi:** 
+- **Yıldız Teknik Üniversitesi:**
+  - Doktora, Bilgisayar Mühendisliği - Öğrenci
   - Yüksek Lisans, Bilgisayar Mühendisliği - Mezun
   - Lisans, Bilgisayar Mühendisliği - Mezun
 - **Süleyman Demirel Üniversitesi:** Diş Hekimliği Fakültesi - Mezuniyet Yok
@@ -32,7 +33,7 @@ Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği m
 # Hello, I'm Muhammed Kayra Bulut! 👋
 
 ## 🌟 About Me
-I am Muhammed Kayra Bulut, born in Kayseri, a graduate and currently a master's student in Computer Engineering at Yıldız Technical University. I work full-time at TÜBİTAK BİLGEM, developing projects using C++ and Python3.
+I am Muhammed Kayra Bulut, born in Kayseri, a graduate of Yıldız Technical University Computer Engineering, with a master's degree from the same university, and currently a PhD student. I work full-time at TÜBİTAK BİLGEM, where I develop projects using C++ and Python3.
 
 ## 💼 Work Experience
 - **TÜBİTAK BİLGEM:** Developing projects using C++ and Python3.
