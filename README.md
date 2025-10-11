@@ -1,60 +1,77 @@
-# Merhaba, Ben Muhammed Kayra Bulut! 👋
+# Merhaba, Ben Muhammed Kayra Bulut!
 
-## 🌟 Hakkımda
-Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği mezunu ve aynı üniversitede yüksek lisans mezunu ve doktora öğrencisi Muhammed Kayra Bulut. TÜBİTAK BİLGEM'de tam zamanlı olarak çalışıyorum ve burada C++ ve Python3 kullanarak projeler geliştiriyorum.
+## Hakkımda
+Ben, Kayseri doğumlu, Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği lisans ve yüksek lisans mezunu, aynı üniversitede doktora öğrencisi Muhammed Kayra Bulut. TÜBİTAK BİLGEM Kriptoloji Bölümü'nde tam zamanlı Yazılım Mühendisi olarak çalışıyorum; C++ ve Python ile kriptografik güvenlik sistemleri ve NLP/LLM projeleri geliştiriyorum.
 
-## 💼 İş Deneyimi
-- **TÜBİTAK BİLGEM:** C++ ve Python3 ile projeler geliştiriyorum.
+## İş Deneyimi
+- **TÜBİTAK BİLGEM:** Kriptoloji Bölümü'nde C++ ve Python3 ile güvenlik projeleri geliştiriyorum.
 - **Mobillium:** Kotlin kullanarak mobil projeler üzerinde çalıştım.
 - **TCDD:** Python ile projeler geliştirdim.
 
-## 🎓 Eğitim
+## Eğitim
 - **Yıldız Teknik Üniversitesi:**
   - Doktora, Bilgisayar Mühendisliği - Öğrenci
-  - Yüksek Lisans, Bilgisayar Mühendisliği - Mezun
-  - Lisans, Bilgisayar Mühendisliği - Mezun
+  - Yüksek Lisans, Bilgisayar Mühendisliği - Mezun (AGNO: 3.71)
+  - Lisans, Bilgisayar Mühendisliği - Mezun (AGNO: 3.67)
 - **Süleyman Demirel Üniversitesi:** Diş Hekimliği Fakültesi - Mezuniyet Yok
 
-## 🛠️ Teknik Beceriler
-- Diller: Python, Java, C, Matlab
-- Geliştirici Araçları: VS Code, Android Studio, Intellij Idea Ultimate, Eclipse IDE, DevCpp
-- Teknolojiler/Çerçeveler: Linux, GitHub, Git, nlohhman/json
+## Teknik Beceriler
+- Diller: Python, C++, C, SQL, Java, Kotlin, Bash, MATLAB
+- Yapay Zeka: NLP & LLMs (Transformers, RAG, Gemini API), TensorFlow, Keras, NumPy, Pandas
+- Altyapı & DevOps: Docker, Linux (Red Hat/Ubuntu), PostgreSQL, Patroni, Git, Jenkins, CI/CD
+- Araçlar: Botan, CMake, GoogleTest, PyQt, Protobuf, ROS, GDB
 
-## ✨ Ekstra
-- Uluslararası Öğrenci Kulübü Üyesi, Gıda Dağıtımı Gönüllüsü, Öğrenci Yurt Eğitim Görevlisi, Gençlik Lideri
+## Yayınlar
+- [Türkçe Sağlık Danışmanlığında LLM Kullanım Potansiyeli](http://jes.ksu.edu.tr/tr/pub/issue/92254/1613938) — KSÜ Mühendislik Bilimleri Dergisi, 2025
+- [LLM Tabanlı Sanal Doktor Asistanları](https://ieeexplore.ieee.org/abstract/document/10710973) — IEEE IDAP 2024
+- [Patient-Doctor QA-TR (321K)](https://huggingface.co/datasets/kayrab/patient-doctor-qa-tr-321179) — Açık kaynak Türkçe tıbbi diyalog veri seti
 
-## 🌐 Sosyal Medya
+## Ekstra
+- YTÜ Mentorluk Kulübü Mentoru, Uluslararası Öğrenci Kulübü Üyesi, Gıda Dağıtımı Gönüllüsü, Gençlik Lideri
+- YTÜ ve ÖNDER Derneği'nde yapay zeka ve LLM konularında eğitmenlik ve misafir dersler
+
+## Sosyal Medya
 - **GitHub:** [kaayra2000](https://github.com/kaayra2000)
-- **Twitter:** [@kayrabulut39](https://twitter.com/kayrabulut39)
 - **LinkedIn:** [Muhammed Kayra Bulut](https://www.linkedin.com/in/muhammed-kayra-bulut-625b161a2/)
+- **Hugging Face:** [kayrab](https://huggingface.co/kayrab)
+- **Twitter:** [@kayrabulut39](https://twitter.com/kayrabulut39)
 
 ---
 
-# Hello, I'm Muhammed Kayra Bulut! 👋
+# Hello, I'm Muhammed Kayra Bulut!
 
-## 🌟 About Me
-I am Muhammed Kayra Bulut, born in Kayseri, a graduate of Yıldız Technical University Computer Engineering, with a master's degree from the same university, and currently a PhD student. I work full-time at TÜBİTAK BİLGEM, where I develop projects using C++ and Python3.
+## About Me
+I am Muhammed Kayra Bulut, born in Kayseri, a graduate of Yıldız Technical University Computer Engineering (B.Sc. & M.Sc.), and currently a PhD student at the same university. I work full-time as a Software Engineer at TÜBİTAK BİLGEM Department of Cryptology, developing cryptographic security systems and NLP/LLM projects using C++ and Python.
 
-## 💼 Work Experience
-- **TÜBİTAK BİLGEM:** Developing projects using C++ and Python3.
+## Work Experience
+- **TÜBİTAK BİLGEM:** Developing security projects using C++ and Python3 at the Dept. of Cryptology.
 - **Mobillium:** Worked on mobile projects using Kotlin.
 - **TCDD:** Developed projects using Python.
 
-## 🎓 Education
-- **Yıldız Technical University:** 
-  - Master's Degree in Computer Engineering - Graduate
-  - Bachelor's Degree in Computer Engineering - Graduate
+## Education
+- **Yıldız Technical University:**
+  - Ph.D., Computer Engineering - Student
+  - Master's Degree in Computer Engineering - Graduate (GPA: 3.71)
+  - Bachelor's Degree in Computer Engineering - Graduate (GPA: 3.67)
 - **Süleyman Demirel University:** Faculty of Dentistry - No Graduation
 
-## 🛠️ Technical Skills
-- Languages: Python, Java, C, Matlab
-- Developer Tools: VS Code, Android Studio, Intellij Idea Ultimate, Eclipse IDE, DevCpp
-- Technologies/Frameworks: Linux, GitHub, Git, nlohhman/json
+## Technical Skills
+- Languages: Python, C++, C, SQL, Java, Kotlin, Bash, MATLAB
+- AI: NLP & LLMs (Transformers, RAG, Gemini API), TensorFlow, Keras, NumPy, Pandas
+- Infrastructure & DevOps: Docker, Linux (Red Hat/Ubuntu), PostgreSQL, Patroni, Git, Jenkins, CI/CD
+- Tools: Botan, CMake, GoogleTest, PyQt, Protobuf, ROS, GDB
 
-## ✨ Additional
-- Member of International Student Club, Volunteer in Food Distribution, Dormitory Education Officer, Youth Leader
+## Publications
+- [Potential Use of LLMs in Patient-Doctor Communication](http://jes.ksu.edu.tr/tr/pub/issue/92254/1613938) — KSU Journal of Engineering Sciences, 2025
+- [LLM-Based Virtual Doctor Assistants](https://ieeexplore.ieee.org/abstract/document/10710973) — IEEE IDAP 2024
+- [Patient-Doctor QA-TR (321K)](https://huggingface.co/datasets/kayrab/patient-doctor-qa-tr-321179) — Open-source Turkish medical dialogue dataset
 
-## 🌐 Social Media
+## Additional
+- YTU Mentorship Club Mentor, International Student Club Member, Food Distribution Volunteer, Youth Leader
+- AI and LLM instructor/guest lecturer at YTU and ÖNDER Association
+
+## Social Media
 - **GitHub:** [kaayra2000](https://github.com/kaayra2000)
-- **Twitter:** [@kayrabulut39](https://twitter.com/kayrabulut39)
 - **LinkedIn:** [Muhammed Kayra Bulut](https://www.linkedin.com/in/muhammed-kayra-bulut-625b161a2/)
+- **Hugging Face:** [kayrab](https://huggingface.co/kayrab)
+- **Twitter:** [@kayrabulut39](https://twitter.com/kayrabulut39)
